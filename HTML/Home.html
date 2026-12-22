@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Autoservicio Perez | Inicio </title>
+
+    <!-- Fuente Montserrat: Es la que da el estilo limpio y geométrico de la web de referencia -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../CSS/home.css" />
+  <link rel="stylesheet" href="../CSS/footer.css" />
+  
+</head>
+
+
+<body>
+
+    <!--1 Barra Superior Redes Sociales  top-bar  -->
+
+    <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="social-links">
+        <!-- Íconos minimalistas en SVG para no depender de librerías externas -->
+        <a href="#" aria-label="Facebook" title="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram" title="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn" title="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- 2 Cabecera Prncipal Header -->
+
+  <header class="main-header">
+    <div class="container header-inner">
+      <!-- Logo estilo geométrico + nombre del taller -->
+      <a href="home.html" class="logo">
+        <img src="../IMAGENES/Loogo.png">
+      </a>
+
+      <!-- Menú de navegación: cada enlace apunta a su propio archivo HTML -->
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="home.html" class="active">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+
+          <!-- Menú desplegable "Servicios" idéntico al que se abre en el seg 0:28 del video -->
+          <li class="dropdown-parent">
+            <a href="servicios.html">Servicios</a>
+            <ul class="dropdown-menu">
+              <li><a href="servicios.html#preventivo">Mantenimiento Preventivo</a></li>
+              <li><a href="servicios.html#frenos">Frenos y Suspensión</a></li>
+              <li><a href="servicios.html#aceite">Cambio de Aceite</a></li>
+              <li><a href="servicios.html#motor">Motor y Diagnóstico Electrónico</a></li>
+            </ul>
+          </li>
+
+          <!-- <li><a href="citas.html">Citas</a></li>--> <!--ESTO ES PARA QUE SALGA LA PANTALLA PRINCIAL EL HEADER-->
+          <li><a href="contactenos.html">Contáctenos</a></li>
+        
+
+          <!-- Botón para abrir el modal de Iniciar Sesión -->
+          <li>
+           <!--<button type="button" class="btn-login-nav" id="openLoginBtn">Iniciar Sesión</button>--> 
+
+           <button type="button" class="btn-login-nav" id="openLoginBtn" onclick="location.href='login.html'">Iniciar Sesión</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+    <!-- 3 Carrucel Prncipal Hero -->
+
+  <section class="hero-slider" id="heroSlider">
+  <!-- Flechas para ir a la diapositiva anterior o siguiente -->
+  <button type="button" class="slider-btn prev" id="prevBtn" aria-label="Anterior">&#10094;</button>
+  <button type="button" class="slider-btn next" id="nextBtn" aria-label="Siguiente">&#10095;</button>
+
+  <!-- Pista horizontal que contiene todas las diapositivas -->
+  <div class="slides-track" id="slidesTrack">
+
+    <!-- SLIDE 1 -->
+    <div class="slide active">
+      <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1600&q=80');"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-body">
+        <div class="hex-icon anim-item">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8">
+            <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
+            <circle cx="7" cy="17" r="2"/>
+            <circle cx="17" cy="17" r="2"/>
+          </svg>
+        </div>
+        <h1 class="anim-item">DIAGNÓSTICO VEHICULAR<br>Y MANTENIMIENTO CORRECTIVO</h1>
+        <p class="anim-item">Procedimiento realizado por nuestro equipo técnico para conocer el estado real en el cual se encuentra tu auto</p>
+        <a href="servicios.html" class="btn-ver-mas anim-item">VER MÁS</a>
+      </div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide">
+      <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1600&q=80');"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-body">
+        <div class="hex-icon anim-item">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+          </svg>
+        </div>
+        <h1 class="anim-item">MANTENIMIENTOS PREVENTIVOS<br>POR KILOMETRAJE</h1>
+        <p class="anim-item">Una de las claves es mantenerlo de manera tal que tu auto tenga una excelente vida útil</p>
+        <a href="servicios.html" class="btn-ver-mas anim-item">VER MÁS</a>
+      </div>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="slide">
+      <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80');"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-body">
+        <div class="hex-icon anim-item">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </div>
+        <h1 class="anim-item">FRENOS, SUSPENSIÓN,<br>ACEITE Y MOTOR</h1>
+        <p class="anim-item">Atención mecánica integral con historial por placa y control de repuestos en almacén</p>
+        <a href="servicios.html" class="btn-ver-mas anim-item">VER MÁS</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Puntitos indicadores en la parte inferior central -->
+  <div class="slider-dots" id="sliderDots">
+    <button type="button" class="dot active" data-index="0" aria-label="Diapositiva 1"></button>
+    <button type="button" class="dot" data-index="1" aria-label="Diapositiva 2"></button>
+    <button type="button" class="dot" data-index="2" aria-label="Diapositiva 3"></button>
+  </div>
+</section>
+
+    <!-- 4 Franja de Servicio -->
+
+    <section class="cta-bar">
+      <div class="container cta-bar-inner">
+        <h2>AGENDA TU SERVICIO EN LÍNEA ¡AHORA!</h2>
+        <a href="citas.html" class="btn-agende">AGENDE AQUÍ</a>
+      </div>
+    </section>
+  </main>
+
+ 
+  <!-- 5  SECCIÓN BIENVENIDO A AUTOSERVICIO PÉREZ-->
+ 
+    <section class="welcome-section" id="bienvenido">
+  <div class="container welcome-inner">
+
+    <!-- Título principal centrado arriba del bloque de 2 columnas -->
+    <div class="welcome-header">
+      <h2>BIENVENIDO A AUTOSERVICIO PÉREZ</h2>
+    </div>
+
+    <!-- Contenedor de 2 columnas: texto a la izquierda y foto a la derecha -->
+    <div class="welcome-grid">
+
+      <!-- Columna izquierda: presentación del taller y enlace a nosotros.html -->
+      <div class="welcome-text">
+        <p>
+          En AutoServicio Pérez nos especializamos en el mantenimiento y reparación de vehículos de distintas
+          marcas y modelos en Lima, atendiendo servicios preventivos, frenos, suspensión, cambio de aceite,
+          motor y diagnóstico electrónico.
+        </p>
+        <p>
+          Contamos con 1 administrador y 7 colaboradores (6 mecánicos y 1 recepcionista) enfocados en brindar
+          atención ordenada, respaldo técnico y registro confiable de cada vehículo por placa, kilometraje y
+          trabajos realizados.
+        </p>
+        <p>
+          En AutoServicio Pérez estamos comprometidos con la calidad en cada servicio, el control transparente
+          de repuestos y la satisfacción de nuestros clientes.
+        </p>
+
+        <!-- Enlace directo hacia nosotros.html -->
+        <a href="nosotros.html" class="btn-conoce-mas" id="btnConoceMas">CONOCE MÁS</a>
+      </div>
+
+      <!-- Columna derecha: fotografía del técnico revisando el motor -->
+      <div class="welcome-media">
+        <img
+          src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1000&q=80"
+          alt="Técnico de AutoServicio Pérez realizando revisión mecánica en el motor"
+        />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- 6  Seccion ¿Por que  Nosotros?-->
+
+  <section class="why-us-section" id="por-que-nosotros">
+  <div class="container why-us-inner">
+
+    <!-- Encabezado principal de la sección -->
+    <div class="why-us-header">
+      <h2>¿POR QUÉ NOSOTROS?</h2>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- Párrafos introductorios centrados -->
+    <div class="why-us-intro">
+      <p>
+        En AutoServicio Pérez combinamos experiencia técnica en Lima con un sistema digital de control para atender
+        tu vehículo con orden, puntualidad y transparencia en cada etapa del servicio.
+      </p>
+      <p>
+        Desde nuestra plataforma web puedes consultar el historial de tu auto por placa, agendar citas sin esperas
+        innecesarias y revisar el avance de tu orden sin tener que llamar o acudir al taller.
+      </p>
+    </div>
+
+    <!-- 3 columnas de beneficios clave del taller -->
+    <div class="why-us-grid">
+
+      <!-- Columna 1: Atención y seguimiento claro -->
+      <article class="why-card">
+        <div class="why-hex">
+          <!-- Ícono de teléfono / atención directa -->
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="1.6">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </div>
+        <h3>Servicio al cliente transparente y seguimiento en línea</h3>
+        <span class="mini-line"></span>
+        <p>
+          Conoce el estado real de tu vehículo (en diagnóstico, reparación o listo) y recibe cotizaciones claras
+          antes de realizar cualquier trabajo adicional.
+        </p>
+      </article>
+
+      <!-- Columna 2: Taller físico ordenado + control de repuestos -->
+      <article class="why-card">
+        <div class="why-hex">
+          <!-- Ícono de taller / cochera -->
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="1.6">
+            <path d="M3 10L12 3l9 7v11H3V10z"/>
+            <path d="M7 21v-7h10v7"/>
+            <path d="M7 17h10"/>
+          </svg>
+        </div>
+        <h3>Especialistas en mecánica y repuestos controlados</h3>
+        <span class="mini-line"></span>
+        <p>
+          Atendemos mantenimiento preventivo, frenos, suspensión, cambio de aceite, motor y diagnóstico electrónico
+          con repuestos registrados y trazables en almacén.
+        </p>
+      </article>
+
+      <!-- Columna 3: Citas programadas + historial por kilometraje -->
+      <article class="why-card">
+        <div class="why-hex">
+          <!-- Ícono de carretera / ruta -->
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="1.6">
+            <path d="M4 20L9 4h6l5 16"/>
+            <line x1="12" y1="6" x2="12" y2="9"/>
+            <line x1="12" y1="12" x2="12" y2="15"/>
+            <line x1="12" y1="18" x2="12" y2="20"/>
+          </svg>
+        </div>
+        <h3>Ahorra tiempo con citas y recordatorios oportunos</h3>
+        <span class="mini-line"></span>
+        <p>
+          Programa tu atención en bloques horarios definidos y mantén el historial por placa con recordatorios para
+          tus próximos mantenimientos preventivos.
+        </p>
+      </article>
+
+    </div>
+
+    <!-- Botón inferior centrado "LEER MÁS": lleva directamente a nosotros.html -->
+<div class="why-us-footer">
+  <a href="nosotros.html" class="btn-leer-mas" id="btnLeerMasWhyUs">LEER MÁS</a>
+</div>
+
+  </div>
+</section>
+
+
+<!-- 7  SECCIÓN: MEJORA EL RENDIMIENTO DE TU VEHÍCULO ESTE FIN DE AÑO?-->
+
+<section class="performance-section" id="rendimiento-servicios">
+  <div class="container performance-inner">
+
+    <!-- Encabezado de la sección -->
+    <div class="performance-header">
+      <h2>MEJORA EL RENDIMIENTO DE TU VEHÍCULO ESTE FIN DE AÑO</h2>
+      <span class="divider-line"></span>
+      <p class="performance-subtitle">Optimiza tu tiempo agendando ese servicio que sabes tu auto necesita.</p>
+    </div>
+
+    <!-- Contenedor con las 3 tarjetas de servicios en fila -->
+    <div class="services-row">
+
+      <!-- Tarjeta 1: Servicio de Membresía -->
+      <a href="servicios.html#membresia" class="service-promo-card">
+        <div class="service-img-wrapper">
+          <img 
+            src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80" 
+            alt="Mecánico atendiendo a cliente con orden de servicio"
+          />
+        </div>
+        <div class="service-label-bar">
+          <span class="service-title">SERVICIO DE MEMBRESÍA</span>
+          <span class="service-arrow">&#10230;</span>
+        </div>
+      </a>
+
+      <!-- Tarjeta 2: Servicio de Frenos -->
+      <a href="servicios.html#frenos" class="service-promo-card">
+        <div class="service-img-wrapper">
+          <img 
+            src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=600&q=80" 
+            alt="Revisión de discos y pastillas de frenos"
+          />
+        </div>
+        <div class="service-label-bar">
+          <span class="service-title">SERVICIO DE FRENOS</span>
+          <span class="service-arrow">&#10230;</span>
+        </div>
+      </a>
+
+      <!-- Tarjeta 3: Tune Up -->
+      <a href="cambio-aceite.html" class="service-promo-card">
+        <div class="service-img-wrapper">
+          <img 
+            src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=600&q=80" 
+            alt="Mecánico realizando afinamiento del motor"
+          />
+        </div>
+        <div class="service-label-bar">
+          <span class="service-title">CAMBIO DE ACEITE</span>
+          <span class="service-arrow">&#10230;</span>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- Botón inferior "MÁS SERVICIOS" -->
+    <div class="performance-footer">
+      <a href="servicios.html" class="btn-mas-servicios">MÁS SERVICIOS</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- 8  SECCIÓN GALERÍA DE VEHÍCULOS -->
+
+<section class="workshop-gallery" id="galeria-taller">
+
+  <!-- Barra superior de puntos indicadores centrados (8 puntos como en la imagen) -->
+  <div class="workshop-dots" id="workshopDots" aria-label="Galería del taller">
+    <button type="button" class="w-dot active" data-windex="0" aria-label="Imagen 1"></button>
+    <button type="button" class="w-dot" data-windex="1" aria-label="Imagen 2"></button>
+    <button type="button" class="w-dot" data-windex="2" aria-label="Imagen 3"></button>
+    <button type="button" class="w-dot" data-windex="3" aria-label="Imagen 4"></button>
+    <button type="button" class="w-dot" data-windex="4" aria-label="Imagen 5"></button>
+    <button type="button" class="w-dot" data-windex="5" aria-label="Imagen 6"></button>
+    <button type="button" class="w-dot" data-windex="6" aria-label="Imagen 7"></button>
+    <button type="button" class="w-dot" data-windex="7" aria-label="Imagen 8"></button>
+  </div>
+
+  <!-- Marco que recorta lo que queda fuera del ancho de pantalla -->
+  <div class="workshop-viewport">
+    <!-- Pista horizontal que se desplaza de lado a lado igual que el carrusel superior -->
+    <div class="workshop-track" id="workshopTrack">
+
+      <!-- Imagen 1: Mecánico revisando motor en taller -->
+      <div class="w-slide active">
+        <div class="w-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1600&q=80');"></div>
+      </div>
+
+      <!-- Imagen 2: Autos dentro del taller mecánico en elevador -->
+      <div class="w-slide">
+        <div class="w-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1600&q=80');"></div>
+      </div>
+
+      <!-- Imagen 3: Técnico trabajando en el motor abierto -->
+      <div class="w-slide">
+        <div class="w-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1600&q=80');"></div>
+      </div>
+
+      <!-- Imagen 4: Revisión de frenos y suspensión en taller -->
+      <div class="w-slide">
+        <div class="w-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1600&q=80');"></div>
+      </div>
+
+      <!-- Imagen 5: Taller automotriz con vehículos en servicio -->
+      <div class="w-slide">
+        <div class="w-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1504222490345-c075b6008014?auto=format&fit=crop&w=1600&q=80');"></div>
+      </div>
+
+      <!-- Imagen 6: Mecánico realizando diagnóstico y ajuste -->
+      <div class="w-slide">
+        <div class="w-slide-bg" style="background-image: url('https://hips.hearstapps.com/es.h-cdn.co/cades/contenidos/53393/rechazo-coche-taller.jpg');"></div>
+      </div>
+
+      <!-- Imagen 7: Mantenimiento preventivo en bahía de taller -->
+      <div class="w-slide">
+        <div class="w-slide-bg" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlX-EKni8QJALPOkkqUIwmfn3_8XE9F4PYV_mF0ljEB82Y_sIhPztaywg&s=10');"></div>
+      </div>
+
+      <!-- Imagen 8: Técnico reparando sistema mecánico del vehículo -->
+      <div class="w-slide">
+        <div class="w-slide-bg" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyQDZ2-cOMfkcDSqpAYmP9WHKxDYc80JsuFmHeKRt4sncPFw5X0qa3R4Cl&s=10');"></div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+
+<!-- 9  Seccion ¿Que necesitas ?-->
+<section class="needs-section" id="que-necesitas">
+  <div class="container needs-inner">
+
+    <!-- Encabezado de la sección -->
+    <div class="needs-header">
+      <h2>¿QUE NECESITAS?</h2>
+      <span class="divider-line"></span>
+      <p class="needs-subtitle">
+        Contamos con gran variedad de servicios que podrían ayudarte con el mejoramiento y desempeño de tú auto
+      </p>
+    </div>
+
+    <!-- Grilla de 6 servicios (3 columnas x 2 filas) -->
+    <div class="needs-grid">
+
+      <!-- 1. Servicio de frenos -->
+      <a class="need-item" data-servicio="Servicio de frenos">
+        <h3>Servicio de frenos</h3>
+        <div class="need-content">
+          <div class="need-icon" aria-hidden="true">
+            <!-- Ícono lineal de rueda / freno -->
+            <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="#1f1f1f" stroke-width="1.6">
+              <circle cx="24" cy="24" r="17"/>
+              <circle cx="24" cy="24" r="11"/>
+              <circle cx="24" cy="24" r="4"/>
+              <line x1="24" y1="7" x2="24" y2="13"/>
+              <line x1="24" y1="35" x2="24" y2="41"/>
+              <line x1="7" y1="24" x2="13" y2="24"/>
+              <line x1="35" y1="24" x2="41" y2="24"/>
+            </svg>
+          </div>
+          <p>
+            Para poder estar seguros de la eficiencia total de los frenos se deben realizar comprobaciones de desgaste de pastillas y discos
+          </p>
+        </div>
+      </a>
+
+      <!-- 2. Cambio de aceite y filtro del motor -->
+      <a  class="need-item" data-servicio="Cambio de aceite y filtro del motor">
+        <h3>Cambio de aceite y filtro del motor</h3>
+        <div class="need-content">
+          <div class="need-icon" aria-hidden="true">
+            <!-- Ícono lineal de indicador / medidor -->
+            <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="#1f1f1f" stroke-width="1.6">
+              <path d="M8 29a19 19 0 0 1 32 0"/>
+              <line x1="24" y1="29" x2="33" y2="16"/>
+              <line x1="24" y1="10" x2="24" y2="14"/>
+              <line x1="24" y1="18" x2="24" y2="22"/>
+              <circle cx="24" cy="29" r="2.5"/>
+            </svg>
+          </div>
+          <p>
+            Es importante realizar este servicio ya sea por kilometraje cumplido o por tiempo, esto de acuerdo al tipo de aceite que utilice su vehículo.
+          </p>
+        </div>
+      </a>
+
+      <!-- 3. Mantenimientos preventivos -->
+      <a class="need-item" data-servicio="Mantenimientos preventivos">
+        <h3>Mantenimientos preventivos</h3>
+        <div class="need-content">
+          <div class="need-icon" aria-hidden="true">
+            <!-- Ícono lineal de engranajes / inspección -->
+            <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="#1f1f1f" stroke-width="1.6">
+              <circle cx="17" cy="24" r="7"/>
+              <circle cx="33" cy="16" r="5"/>
+              <path d="M17 14v3M17 31v3M7 24h3M24 24h3M10 17l2 2M22 29l2 2M24 17l-2 2M12 29l-2 2"/>
+            </svg>
+          </div>
+          <p>
+            Una de las mejores maneras de garantizar que tu auto tenga una excelente vida útil es llevando a cabo los controles periódicos de mantenimiento preventivo.
+          </p>
+        </div>
+      </a>
+
+      <!-- 4. Servicio de suspensión y dirección -->
+      <a class="need-item" data-servicio="Servicio de suspensión y dirección">
+        <h3>Servicio de suspensión y dirección.</h3>
+        <div class="need-content">
+          <div class="need-icon" aria-hidden="true">
+            <!-- Ícono lineal de brazo de suspensión / rótula -->
+            <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="#1f1f1f" stroke-width="1.6">
+              <circle cx="15" cy="31" r="6"/>
+              <circle cx="33" cy="17" r="5"/>
+              <path d="M20 27l9-7M12 26l16-13"/>
+            </svg>
+          </div>
+          <p>
+            Es de suma importancia mantenerse al tanto de los posibles problemas, ruidos, golpeteos e inconvenientes que se presenten en la parte baja de nuestros autos.
+          </p>
+        </div>
+      </a>
+
+      <!-- 5. Diagnóstico y mantenimiento -->
+      <a  class="need-item" data-servicio="Diagnóstico y mantenimiento">
+        <h3>Diagnóstico y mantenimiento.</h3>
+        <div class="need-content">
+          <div class="need-icon" aria-hidden="true">
+            <!-- Ícono lineal de auto con lupa de diagnóstico -->
+            <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="#1f1f1f" stroke-width="1.6">
+              <path d="M8 28h3l3-6h12l3 6h5v6H8v-6z"/>
+              <circle cx="14" cy="34" r="3"/>
+              <circle cx="31" cy="34" r="3"/>
+              <circle cx="34" cy="20" r="6"/>
+              <line x1="38.5" y1="24.5" x2="43" y2="29"/>
+            </svg>
+          </div>
+          <p>
+            Tiene como objetivo identificar y prevenir algunas fallas que tenga el vehículo, realizar una cotización de las reparaciones y, además, recomendarte cuales son las mejores soluciones posibles para dicho problema.
+          </p>
+        </div>
+      </a>
+
+      <!-- 6. Servicio de baterías -->
+      <a class="need-item" data-servicio="Servicio de baterías">
+        <h3>Servicio de baterías.</h3>
+        <div class="need-content">
+          <div class="need-icon" aria-hidden="true">
+            <!-- Ícono lineal de batería automotriz con signos + y - -->
+            <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="#1f1f1f" stroke-width="1.6">
+              <rect x="8" y="15" width="32" height="21" rx="2"/>
+              <line x1="14" y1="15" x2="14" y2="11"/>
+              <line x1="34" y1="15" x2="34" y2="11"/>
+              <line x1="14" y1="25" x2="20" y2="25"/>
+              <line x1="31" y1="22" x2="31" y2="28"/>
+              <line x1="28" y1="25" x2="34" y2="25"/>
+            </svg>
+          </div>
+          <p>
+            La batería de nuestro auto se encarga de almacenar la energía eléctrica generada por el alternador mientras el vehículo está encendido, al darle mantenimiento adecuado te evitarás quedarte varado en carretera.
+          </p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+      <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <!-- Columna 1: logo y descripción -->
+      <div class="footer-col">
+        <a href="home.html" class="footer-logo" aria-label="Ir al inicio">
+          <img src="../IMAGENES/Loogo.png" alt="Autoservicio Perez">
+        </a>
+        <p class="footer-tagline">
+          Taller de servicio automotriz<br>
+          Mantenimiento y diagnóstico<br>
+          Lima, Perú
+        </p>
+      </div>
+
+      <!-- Columna 2: contacto (cambia los datos por los reales) -->
+      <div class="footer-col">
+        <h4>Contáctenos</h4>
+        <ul class="footer-contact">
+          <li>Móvil: <a href="tel:+51936487064">936 487 064</a></li>
+          <li>WhatsApp: <a href="https://wa.me/51936487064" target="_blank" rel="noopener">936 487 064</a></li>
+          <li>Correo: <a href="mailto:correo@tudominio.com">correo@tudominio.com</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 3: enlaces de Nosotros -->
+      <div class="footer-col">
+        <h4>Nosotros</h4>
+        <ul class="footer-links">
+          <li><a href="nosotros.html#quienes-somos">¿Quiénes somos?</a></li>
+          <li><a href="nosotros.html#mision-vision">Misión y visión</a></li>
+          <li><a href="nosotros.html#compromiso">Nuestro compromiso</a></li>
+          <li><a href="home.html#por-que-nosotros">¿Por qué nosotros?</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 4: citas y redes -->
+      <div class="footer-col">
+        <a href="citas.html" class="footer-cta">Agende ahora</a>
+        <p class="footer-follow">Síguenos en:</p>
+        <div class="footer-social">
+          <a href="#" class="social-fb" aria-label="Facebook" title="Facebook">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-ig" aria-label="Instagram" title="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-in" aria-label="LinkedIn" title="LinkedIn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://wa.me/51936487064" target="_blank" rel="noopener" class="social-wa" aria-label="WhatsApp" title="WhatsApp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+          </a>
+          <a href="mailto:correo@tudominio.com" class="social-mail" aria-label="Correo" title="Correo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    <div class="container">
+      &copy; 2026 <strong>AutoServicio Pérez</strong>. Todos los derechos reservados.
+    </div>
+  </div>
+
+  <!-- Botón volver arriba -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+    <script src="../JS/Home.js"></script>
+    <script src="../JS/footer.js"></script>
+    <script src="../JS/agendar.js"></script>
+</body>
+</html>
+

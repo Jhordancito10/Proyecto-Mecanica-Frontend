@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Servicios | AutoServicio Pérez</title>
+
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="../CSS/home.css" />
+    <link rel="stylesheet" href="../CSS/servicios.css">
+<link rel="stylesheet" href="../CSS/footer.css" />
+
+  <script>
+    // Si alguien entra a servicios.html#frenos, lo mandamos a la página de Frenos y Suspensión
+    function irAFrenos() {
+      if (location.hash === '#frenos') {
+        location.replace('frenos-suspension.html');
+      }
+    }
+    irAFrenos();
+    window.addEventListener('hashchange', irAFrenos);
+  </script>
+
+
+       <script>
+      // Redirige los enlaces viejos del menú a las páginas de cada servicio
+      var destinos = {
+        '#frenos': 'frenos-suspension.html',
+        '#aceite': 'cambio-aceite.html',
+        '#motor': 'motor-diagnostico.html'
+      };
+
+      function redirigirServicio() {
+        var destino = destinos[location.hash];
+        if (destino) {
+          location.replace(destino);
+        }
+      }
+
+      redirigirServicio();
+      window.addEventListener('hashchange', redirigirServicio);
+    </script>
+
+</head>
+
+<body>
+  <!-- Barra superior -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="social-links">
+        <a href="#" aria-label="Facebook" title="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram" title="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn" title="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="home.html" class="logo">
+        <img src="../IMAGENES/Loogo.png">
+      </a>
+
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="home.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+
+          <li class="dropdown-parent">
+            <a href="servicios.html" class="active">Servicios</a>
+            <ul class="dropdown-menu">
+              <li><a href="servicios.html#preventivo">Mantenimiento Preventivo</a></li>
+              <li><a href="servicios.html#frenos">Frenos y Suspensión</a></li>
+              <li><a href="servicios.html#aceite">Cambio de Aceite</a></li>
+              <li><a href="servicios.html#motor">Motor y Diagnóstico Electrónico</a></li>
+            </ul>
+          </li>
+
+          <!--<li><a href="citas.html">Citas</a></li>-->
+          <li><a href="contactenos.html">Contáctenos</a></li>
+         
+          <li>
+            <button type="button" class="btn-login-nav" id="openLoginBtn">Iniciar Sesión</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+    
+  <main class="pagina-servicios">
+
+    <!-- Migas de pan -->
+    <div class="container">
+      <nav class="migas" aria-label="Ruta de navegación">
+        <a href="home.html">Inicio</a>
+        <span>/</span>
+        <span>Mantenimiento preventivo</span>
+      </nav>
+    </div>
+
+    <!-- 1. MANTENIMIENTO PREVENTIVO (imagen izquierda, texto derecha) -->
+    <section class="servicio" id="preventivo">
+      <div class="container servicio-fila">
+        <div class="servicio-imagen">
+          <img src="../IMAGENES/imagen1.png" alt="Técnico realizando un mantenimiento preventivo">
+        </div>
+        <div class="servicio-texto">
+          <h2>MANTENIMIENTO <strong>PREVENTIVO</strong></h2>
+          <ul class="lista-servicio">
+            <li>Diagnóstico con escáner para detectar fallas electrónicas.</li>
+            <li>Limpieza de obturador.</li>
+            <li>Limpieza de inyectores con máquina ultrasonido.</li>
+            <li>Puesta a punto con lámpara estroboscópica de motores a gas, diesel y gasolina.</li>
+            <li>Prueba de sensores, solenoides, activadores, etc., con osciloscopio.</li>
+            <li>Análisis de gases computarizado.</li>
+            <li>Recarga de aire acondicionado.</li>
+            <li>Cambio de fluidos de frenos, transmisión, dirección y diferenciales.</li>
+            <li>Purificación del sistema de aire acondicionado.</li>
+            <li>Limpieza del sistema de refrigeración y cambio de refrigerante.</li>
+            <li>Mantenimiento preventivo menor y mayor.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MANTENIMIENTO PREVENTIVO MENOR (texto izquierda, imagen derecha) -->
+    <section class="servicio" id="preventivo-menor">
+      <div class="container servicio-fila invertida">
+        <div class="servicio-imagen">
+          <img src="../IMAGENES/imagen2.png" alt="Cambio de aceite de motor">
+        </div>
+        <div class="servicio-texto">
+          <h2>MANTENIMIENTO PREVENTIVO <strong>MENOR</strong></h2>
+          <ul class="lista-servicio">
+            <li>Cambio de aceite, filtro de aceite y arandela de tapón de cárter.</li>
+            <li>Limpieza y regulación de frenos.</li>
+            <li>Revisión de niveles y sistema de luces.</li>
+            <li>Pulverizado de motor.</li>
+            <li>Lavado exterior y aspirado interior.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MANTENIMIENTO PREVENTIVO MAYOR (imagen izquierda, texto derecha) -->
+    <section class="servicio" id="preventivo-mayor">
+      <div class="container servicio-fila">
+        <div class="servicio-imagen">
+          <img src="../IMAGENES/iamgen3.png" alt="Revisión de suspensión en mantenimiento mayor">
+        </div>
+        <div class="servicio-texto">
+          <h2>MANTENIMIENTO PREVENTIVO <strong>MAYOR</strong></h2>
+          <ul class="lista-servicio">
+            <li>Cambio de aceite, filtro de aceite y arandela de tapón de cárter.</li>
+            <li>Cambio de filtro de aire.</li>
+            <li>Cambio de filtro de combustible.*</li>
+            <li>Cambio de bujías.*</li>
+            <li>Limpieza y regulación de frenos.</li>
+            <li>Revisión del filtro de cabina.</li>
+            <li>Revisión del obturador.</li>
+            <li>Revisión del nivel de humedad del líquido de frenos.</li>
+            <li>Revisión de la suspensión y la dirección.</li>
+            <li>Revisión de presión de llantas.</li>
+            <li>Revisión de niveles y sistema de luces.</li>
+            <li>Diagnóstico con escáner.</li>
+            <li>Pulverizado de motor.</li>
+            <li>Lavado exterior y aspirado interior.</li>
+          </ul>
+          <p class="nota-servicio"><strong>*</strong> Si se requiere</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+   
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-col">
+        <a href="home.html" class="footer-logo" aria-label="Ir al inicio">
+          <img src="../IMAGENES/Loogo.png" alt="Autoservicio Perez">
+        </a>
+        <p class="footer-tagline">
+          Taller de servicio automotriz<br>
+          Mantenimiento y diagnóstico<br>
+          Lima, Perú
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contáctenos</h4>
+        <ul class="footer-contact">
+          <li>Móvil: <a href="tel:+51936487064">936 487 064</a></li>
+          <li>WhatsApp: <a href="https://wa.me/51936487064" target="_blank" rel="noopener">936 487 064</a></li>
+          <li>Correo: <a href="mailto:correo@tudominio.com">correo@tudominio.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Nosotros</h4>
+        <ul class="footer-links">
+          <li><a href="nosotros.html#quienes-somos">¿Quiénes somos?</a></li>
+          <li><a href="nosotros.html#mision-vision">Misión y visión</a></li>
+          <li><a href="nosotros.html#compromiso">Nuestro compromiso</a></li>
+          <li><a href="home.html#por-que-nosotros">¿Por qué nosotros?</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <a href="citas.html" class="footer-cta">Agende ahora</a>
+        <p class="footer-follow">Síguenos en:</p>
+        <div class="footer-social">
+          <a href="#" class="social-fb" aria-label="Facebook" title="Facebook">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-ig" aria-label="Instagram" title="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-in" aria-label="LinkedIn" title="LinkedIn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://wa.me/51936487064" target="_blank" rel="noopener" class="social-wa" aria-label="WhatsApp" title="WhatsApp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+          </a>
+          <a href="mailto:correo@tudominio.com" class="social-mail" aria-label="Correo" title="Correo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    <div class="container">
+      &copy; 2026 <strong>AutoServicio Pérez</strong>. Todos los derechos reservados.
+    </div>
+  </div>
+
+  <!-- Botón volver arriba -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="../JS/footer.js"></script>
+  <script src="../JS/agendar.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Autoservicio Perez | Nosotros</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../CSS/home.css" />
+  <link rel="stylesheet" href="../CSS/nosotros.css" />
+  <link rel="stylesheet" href="../CSS/footer.css" />
+</head>
+
+<body>
+
+  <!-- Barra superior -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="social-links">
+        <a href="#" aria-label="Facebook" title="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram" title="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn" title="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="home.html" class="logo">
+        <img src="../IMAGENES/Loogo.png">
+      </a>
+
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="home.html">Inicio</a></li>
+          <li><a href="nosotros.html" class="active">Nosotros</a></li>
+
+          <li class="dropdown-parent">
+            <a href="servicios.html">Servicios</a>
+            <ul class="dropdown-menu">
+              <li><a href="servicios.html#preventivo">Mantenimiento Preventivo</a></li>
+              <li><a href="servicios.html#frenos">Frenos y Suspensión</a></li>
+              <li><a href="servicios.html#aceite">Cambio de Aceite</a></li>
+              <li><a href="servicios.html#motor">Motor y Diagnóstico Electrónico</a></li>
+            </ul>
+          </li>
+
+         <!-- <li><a href="citas.html">Citas</a></li>-->
+          <li><a href="contactenos.html">Contáctenos</a></li>
+          <li>
+            <button type="button" class="btn-login-nav" id="openLoginBtn">Iniciar Sesión</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Banner -->
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1600&q=80');">
+      <div class="page-hero-body">
+        <h1>Nosotros</h1>
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="home.html">Inicio</a>
+          <span>/</span>
+          <span>Nosotros</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Quiénes somos -->
+    <section class="about-section" id="quienes-somos">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Quiénes somos</h2>
+          <span class="divider-line"></span>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              AutoServicio Pérez es un taller mecánico ubicado en Lima, especializado en el mantenimiento y la
+              reparación de vehículos de distintas marcas y modelos. Atendemos mantenimiento preventivo, frenos,
+              suspensión, cambio de aceite, motor y diagnóstico electrónico.
+            </p>
+            <p>
+              Nuestro equipo está conformado por 1 administrador y 7 colaboradores (6 mecánicos y 1 recepcionista),
+              enfocados en brindar una atención ordenada y un respaldo técnico confiable en cada servicio.
+            </p>
+            <p>
+              Llevamos un registro de cada vehículo por placa, kilometraje y trabajos realizados, para que siempre
+              sepas qué se le hizo a tu auto y cuándo toca su próximo mantenimiento.
+            </p>
+            <a href="citas.html" class="btn-dark">Agendar una cita</a>
+          </div>
+
+          <div class="about-media reveal">
+            <img
+              src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1000&q=80"
+              alt="Técnico de AutoServicio Pérez revisando el motor de un vehículo"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Misión, Visión y Valores -->
+    <section class="mvv-section" id="mision-vision">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Misión y visión</h2>
+          <span class="divider-line"></span>
+        </div>
+
+        <div class="mvv-grid">
+
+          <article class="mvv-card reveal">
+            <div class="mvv-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="5"/>
+                <circle cx="12" cy="12" r="1"/>
+              </svg>
+            </div>
+            <h3>Misión</h3>
+            <span class="mini-line"></span>
+            <p>
+              Brindar servicios de mantenimiento y reparación vehicular con calidad técnica, atención transparente
+              y control confiable de repuestos, cuidando la seguridad y el tiempo de nuestros clientes.
+            </p>
+          </article>
+
+          <article class="mvv-card reveal">
+            <div class="mvv-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3>Visión</h3>
+            <span class="mini-line"></span>
+            <p>
+              Ser un taller de referencia en Lima por la confianza de nuestros clientes, combinando experiencia
+              mecánica con herramientas digitales de seguimiento, citas e historial por placa.
+            </p>
+          </article>
+
+          <article class="mvv-card reveal">
+            <div class="mvv-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3 6.5 7 .9-5.1 4.9 1.3 7L12 17.8 5.8 21.3l1.3-7L2 9.4l7-.9L12 2z"/>
+              </svg>
+            </div>
+            <h3>Valores</h3>
+            <span class="mini-line"></span>
+            <p>
+              Honestidad, responsabilidad, puntualidad y trabajo en equipo. Cotizamos con claridad y cumplimos lo
+              acordado en cada servicio.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Cifras -->
+    <section class="stats-section" aria-label="Cifras del taller">
+      <div class="container stats-grid">
+        <div class="reveal">
+          <span class="stat-number">7</span>
+          <span class="stat-label">Colaboradores</span>
+        </div>
+        <div class="reveal">
+          <span class="stat-number">6</span>
+          <span class="stat-label">Mecánicos</span>
+        </div>
+        <div class="reveal">
+          <span class="stat-number">6</span>
+          <span class="stat-label">Servicios principales</span>
+        </div>
+        <div class="reveal">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Registro por placa</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nuestro compromiso -->
+    <section class="values-section" id="compromiso">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Nuestro compromiso</h2>
+          <span class="divider-line"></span>
+        </div>
+
+        <p class="values-intro reveal">
+          Combinamos experiencia técnica con un sistema digital de control para que tengas información clara en
+          cada etapa del servicio.
+        </p>
+
+        <div class="values-grid">
+
+          <div class="value-item reveal">
+            <div class="value-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div>
+              <h3>Transparencia</h3>
+              <p>Cotizaciones claras antes de realizar cualquier trabajo adicional en tu vehículo.</p>
+            </div>
+          </div>
+
+          <div class="value-item reveal">
+            <div class="value-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div>
+              <h3>Seguimiento en línea</h3>
+              <p>Consulta el estado de tu auto (en diagnóstico, reparación o listo) desde nuestra plataforma web.</p>
+            </div>
+          </div>
+
+          <div class="value-item reveal">
+            <div class="value-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div>
+              <h3>Repuestos controlados</h3>
+              <p>Repuestos registrados y trazables en almacén para cada trabajo realizado.</p>
+            </div>
+          </div>
+
+          <div class="value-item reveal">
+            <div class="value-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div>
+              <h3>Citas y recordatorios</h3>
+              <p>Programa tu atención en bloques horarios definidos y recibe avisos de tus próximos mantenimientos.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja de servicio -->
+    <section class="cta-bar">
+      <div class="container cta-bar-inner">
+        <h2>AGENDA TU SERVICIO EN LÍNEA ¡AHORA!</h2>
+        <a href="citas.html" class="btn-agende">AGENDE AQUÍ</a>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../JS/nosotros.js"></script>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <!-- Columna 1: logo y descripción -->
+      <div class="footer-col">
+        <a href="home.html" class="footer-logo" aria-label="Ir al inicio">
+          <img src="../IMAGENES/Loogo.png" alt="Autoservicio Perez">
+        </a>
+        <p class="footer-tagline">
+          Taller de servicio automotriz<br>
+          Mantenimiento y diagnóstico<br>
+          Lima, Perú
+        </p>
+      </div>
+
+      <!-- Columna 2: contacto (cambia los datos por los reales) -->
+      <div class="footer-col">
+        <h4>Contáctenos</h4>
+        <ul class="footer-contact">
+          <li>Móvil: <a href="tel:+51936487064">936 487 064</a></li>
+          <li>WhatsApp: <a href="https://wa.me/51936487064" target="_blank" rel="noopener">936 487 064</a></li>
+          <li>Correo: <a href="mailto:correo@tudominio.com">correo@tudominio.com</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 3: enlaces de Nosotros -->
+      <div class="footer-col">
+        <h4>Nosotros</h4>
+        <ul class="footer-links">
+          <li><a href="nosotros.html#quienes-somos">¿Quiénes somos?</a></li>
+          <li><a href="nosotros.html#mision-vision">Misión y visión</a></li>
+          <li><a href="nosotros.html#compromiso">Nuestro compromiso</a></li>
+          <li><a href="home.html#por-que-nosotros">¿Por qué nosotros?</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 4: citas y redes -->
+      <div class="footer-col">
+        <a href="citas.html" class="footer-cta">Agende ahora</a>
+        <p class="footer-follow">Síguenos en:</p>
+        <div class="footer-social">
+          <a href="#" class="social-fb" aria-label="Facebook" title="Facebook">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-ig" aria-label="Instagram" title="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-in" aria-label="LinkedIn" title="LinkedIn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://wa.me/51936487064" target="_blank" rel="noopener" class="social-wa" aria-label="WhatsApp" title="WhatsApp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+          </a>
+          <a href="mailto:correo@tudominio.com" class="social-mail" aria-label="Correo" title="Correo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    <div class="container">
+      &copy; 2026 <strong>AutoServicio Pérez</strong>. Todos los derechos reservados.
+    </div>
+  </div>
+
+  <!-- Botón volver arriba -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+
+  <!-------------------------->
+    <script src="../JS/nosotros.js"></script>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('backToTop');
+      if (!btn) return;
+
+      function check() {
+        var y = window.pageYOffset || document.documentElement.scrollTop;
+        btn.classList.toggle('show', y > 300);
+      }
+
+      window.addEventListener('scroll', check);
+      check();
+
+      btn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    })();
+  </script>
+    <script src="../JS/nosotros.js"></script>
+  <script src="../JS/footer.js"></script>
+  <script src="../JS/agendar.js"></script>
+
+</body>
+</html>

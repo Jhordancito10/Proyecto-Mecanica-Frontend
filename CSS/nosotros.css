@@ -1,0 +1,173 @@
+/* NOSOTROS - estilos propios (header, top-bar y franja de citas vienen de home.css) */
+
+/* Banner */
+.page-hero {
+  position: relative;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+.page-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.58);
+}
+.page-hero-body { position: relative; z-index: 1; padding: 0 20px; }
+.page-hero h1 {
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.breadcrumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #dddddd;
+}
+.breadcrumb a { color: #ffffff; text-decoration: none; transition: opacity 0.2s ease; }
+.breadcrumb a:hover { opacity: 0.7; }
+
+/* Títulos */
+.section-title { text-align: center; }
+.section-title h2 {
+  font-size: 26px;
+  font-weight: 300;
+  letter-spacing: 0.6px;
+  color: #3a3a3a;
+  text-transform: uppercase;
+}
+
+/* Quiénes somos */
+.about-section { padding: 76px 0 70px; background-color: #ffffff; }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.about-text p { font-size: 14.5px; color: #6f6f6f; line-height: 1.8; margin-bottom: 16px; }
+.about-text p:last-of-type { margin-bottom: 26px; }
+.about-media img { display: block; width: 100%; height: 360px; object-fit: cover; }
+
+.btn-dark {
+  display: inline-block;
+  background-color: #181818;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 13px 28px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease;
+}
+.btn-dark:hover { background-color: #383838; }
+
+/* Misión / Visión / Valores */
+.mvv-section { padding: 70px 0 78px; background-color: #f7f7f7; }
+.mvv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.mvv-card {
+  background-color: #ffffff;
+  padding: 38px 28px 34px;
+  text-align: center;
+  border-top: 3px solid #1d1d1d;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.mvv-card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08); }
+.mvv-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  border: 1.5px solid #555555;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mvv-card h3 {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #2e2e2e;
+}
+.mvv-card .mini-line { margin: 14px auto 16px; }
+.mvv-card p { font-size: 14px; color: #6f6f6f; line-height: 1.75; }
+
+/* Cifras */
+.stats-section { background-color: #1d1d1d; color: #ffffff; padding: 54px 0; }
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+.stat-number { display: block; font-size: 44px; font-weight: 700; line-height: 1.1; margin-bottom: 8px; }
+.stat-label {
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #cfcfcf;
+}
+
+/* Nuestro compromiso */
+.values-section { padding: 76px 0 84px; background-color: #ffffff; }
+.values-section .divider-line { margin: 16px auto 34px; }
+.values-intro {
+  max-width: 760px;
+  margin: 0 auto 50px;
+  text-align: center;
+  font-size: 14.5px;
+  color: #6f6f6f;
+  line-height: 1.8;
+}
+.values-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 36px 54px; }
+.value-item { display: flex; gap: 18px; align-items: flex-start; }
+.value-check {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #1d1d1d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.value-item h3 { font-size: 14.5px; font-weight: 700; color: #2e2e2e; margin-bottom: 6px; }
+.value-item p { font-size: 13.5px; color: #777777; line-height: 1.7; }
+
+/* Aparición suave al hacer scroll */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.js .reveal.visible { opacity: 1; transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .page-hero { height: 220px; }
+  .page-hero h1 { font-size: 30px; }
+  .about-grid, .mvv-grid, .values-grid { grid-template-columns: 1fr; }
+  .about-grid { gap: 30px; }
+  .about-media img { height: 260px; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); row-gap: 34px; }
+  .stat-number { font-size: 36px; }
+}

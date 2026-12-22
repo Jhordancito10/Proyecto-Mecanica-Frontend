@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Autoservicio Perez | Panel de administración</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/dashboard.css">
+</head>
+<body>
+  <aside class="menu">
+    <img src="../IMAGENES/Loogo.png" alt="Autoservicio Perez">
+    <button type="button" class="opcion activa" data-vista="resumen">Resumen</button>
+    <button type="button" class="opcion" data-vista="ordenes">Órdenes de servicio</button>
+    <button type="button" class="opcion" data-vista="citas">Citas</button>
+    <button type="button" class="opcion" data-vista="clientes">Clientes</button>
+    <button type="button" class="opcion" data-vista="vehiculos">Vehículos</button>
+    <button type="button" class="opcion" data-vista="empleados">Empleados</button>
+    <button type="button" class="opcion" data-vista="items">Servicios e inventario</button>
+    <button type="button" class="opcion" data-vista="pagos">Pagos e ingresos</button>
+    <button type="button" id="btnSalir">Cerrar sesión</button>
+  </aside>
+
+  <main>
+    <header>
+      <h1 id="titulo">Resumen</h1>
+      <button type="button" class="btn principal" id="btnNuevo" hidden>+ Agregar</button>
+    </header>
+
+    <section class="tarjetas" id="tarjetas"></section>
+    <section class="paneles" id="paneles"></section>
+
+    <section id="contenido" hidden>
+      <input type="search" id="buscar" placeholder="Buscar..." aria-label="Buscar">
+      <p id="aviso" role="status"></p>
+      <div class="tabla">
+        <table>
+          <thead><tr id="cabecera"></tr></thead>
+          <tbody id="filas"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="ventana">
+    <form id="formulario" novalidate>
+      <h2 id="tituloForm">Agregar</h2>
+      <div id="campos"></div>
+      <p id="errorForm" role="alert"></p>
+      <div class="botones">
+        <button type="button" class="btn" id="btnCancelar">Cancelar</button>
+        <button type="submit" class="btn principal">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  
+  //HOY 
+<script src="../JS/api.js"></script>
+<script src="../JS/guardar.js"></script>
+<script src="../JS/dashboard.js"></script>
+
+</body>
+</html>
